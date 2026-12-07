@@ -5,17 +5,14 @@ import javax.swing.JPanel;
 import javax.swing.SwingUtilities;
 
 /**
- * Exercise (Chapter 4: GUIs with Swing) — handling button clicks.
- *
+ * Exercise (Chapter 4: GUIs with Swing) — handling button clicks.*
  * This panel shows a label and a button. Your task is to make clicking the
  * button increment a counter and update the label to {@code "Count: N"}. You do
  * this by adding an <em>action listener</em> to the button, as described in
- * Chapter 4.3. Edit only this file.
- *
+ * Chapter 4.3. Edit only this file.*
  * You can run {@code main} to see the window and click the button yourself, and
  * the tests click the button for you (with {@code button.doClick()}) and check
- * the label.
- *
+ * the label.*
  * Relevant reading: 4.3 Handling button clicks.
  */
 public class CounterPanel extends JPanel {
@@ -28,10 +25,10 @@ public class CounterPanel extends JPanel {
   public CounterPanel() {
     add(label);
     add(button);
-    // TODO: add an action listener to `button` (see Chapter 4.3:
-    //       button.addActionListener(...)). When the button is clicked, its
-    //       actionPerformed should increment `count` and then call
-    //       label.setText("Count: " + count) so the label shows the new total.
+    button.addActionListener(event -> {
+        count++;
+        label.setText("Count: " + count);
+    });
   }
 
   /**

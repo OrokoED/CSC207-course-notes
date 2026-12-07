@@ -1,11 +1,9 @@
 /**
- * Exercise (Chapter 14: Regular Expressions) — writing patterns and matching.
- *
+ * Exercise (Chapter 14: Regular Expressions) — writing patterns and matching.*
  * Complete each method so it returns true exactly when the input matches the
  * described pattern. Use String's {@code matches(regex)} method, which returns
  * true iff the <em>whole</em> string matches the regular expression. Edit only
- * this file.
- *
+ * this file.*
  * Relevant reading: 14.6. Regex in Java (and 14.4 for identifier patterns).
  */
 public class Validators {
@@ -20,8 +18,7 @@ public class Validators {
    * @return true iff input is a valid email address
    */
   public static boolean isEmail(String input) {
-    // TODO: return input.matches("...") with an appropriate pattern.
-    return false;
+    return input.matches("[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}");
   }
 
   /**
@@ -33,8 +30,7 @@ public class Validators {
    * @return true iff input matches the phone-number pattern
    */
   public static boolean isPhoneNumber(String input) {
-    // TODO
-    return false;
+    return input.matches("[0-9]{3}-[0-9]{3}-[0-9]{4}");
   }
 
   /**
@@ -46,7 +42,6 @@ public class Validators {
    * @return true iff input is a valid Java identifier
    */
   public static boolean isJavaVariableName(String input) {
-    // TODO
-    return false;
+    return input.matches("[A-Za-z_$][A-Za-z0-9_$]*");
   }
 }
