@@ -47,4 +47,3 @@ public class Manager {
     return worker.work();
   }
 }
-

@@ -1,8 +1,10 @@
 /**
  * Exercise (Chapter 5: Java Gotchas and Subtleties) — shadowing, array copying,
- * and autoboxing.*
+ * and autoboxing.
+ *
  * Each method below has a subtle bug of the kind described in this chapter. Fix
- * all three so the tests pass. Edit only this file.*
+ * all three so the tests pass. Edit only this file.
+ *
  * Relevant reading: 5.1 Shadowing, 5.2 Array Copy, 5.3 Autoboxing.
  */
 public class Gotchas {

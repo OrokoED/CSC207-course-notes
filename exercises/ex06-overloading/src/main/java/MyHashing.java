@@ -1,9 +1,11 @@
 /**
- * Exercise (Chapter 2: Classes) — overloading, constructors, and static methods.*
+ * Exercise (Chapter 2: Classes) — overloading, constructors, and static methods.
+ *
  * "Overloading" means having several methods (or constructors) with the same
  * name that differ in their parameters. Complete the bodies below so the three
  * `hash` methods and the two constructors behave as documented, then run
- * MyHashingTest. Edit only this file.*
+ * MyHashingTest. Edit only this file.
+ *
  * Relevant reading: 2.4. Constructors, 2.5. Overloading methods, 2.7. Static
  * methods.
  */
@@ -17,7 +19,7 @@ public class MyHashing {
 
   /** Creates a MyHashing whose seed starts at 0. */
   public MyHashing() {
-    //
+    // TODO: this constructor takes no arguments; leave the seed at its default.
   }
 
   /**
